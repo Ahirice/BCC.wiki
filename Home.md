@@ -69,7 +69,10 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 
 ## SATOFOLIO, THE CRYPTOCCURENCY CHATBOT
 
-![sato-banner](https://github.com/Ahirice/BCC/blob/master/assets/sato-banner.png?raw=true)
+<p align="center">
+<a href="https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato" target="_blank">
+<img border="0" alt="MessengerButton" src="https://github.com/Ahirice/BCC/blob/master/assets/sato-banner.png?raw=true">
+</p>
 
 [Sato](https://github.com/Ahirice/sato) is a cryptocurrency chatbot made with Python and [Recast.AI](https://recast.ai/?utm_source=brice&utm_medium=specialprincessjustine) The whole creation process of Sato has been documented, allowing you to easily reproduce him by forking the GitHub repo and Recast.AI bot or reconstructing it yourself.
 
@@ -86,6 +89,6 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 
 ## CONTACT
 
-*[Twitter](https://twitter.com/)
-*[LinkedIn](https://www.linkedin.com/in/briceberdah/)
-*[Medium](https://medium.com/@BBerdah)
+* [Twitter](https://twitter.com/)
+* [LinkedIn](https://www.linkedin.com/in/briceberdah/)
+* [Medium](https://medium.com/@BBerdah)
