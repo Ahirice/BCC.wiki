@@ -48,5 +48,12 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 - [SATO Tutorial #1 - Setting up a self-hosted server (ngrok) to let our bot fetch data (crypto prices) from third party APIs.](https://recast.ai/blog/python-cryptobot/?utm_source=brice&utm_medium=specialprincessjustine)
 - [SATO Tutorial #2 - Hosting your server on Heroku using Github](https://recast.ai/blog/github-repo-heroku/?utm_source=brice&utm_medium=specialprincessjustine)
 
+[You can find and fork Sato - BOT from here](https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato)
+
+<p align="center">
+<a href="https://www.messenger.com/t/satofolio" target="_blank">
+<img border="0" alt="MessengerButton" src="assets/messenger.png">
+</p>
+
 ## WHO AM I? & CONTACT
 Soon
