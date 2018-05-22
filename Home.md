@@ -1,4 +1,4 @@
-Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my productions addressing cryptocurrency and decentralization. Happy reading!
+Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
 ## TABLE OF CONTENTS
 - [DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS](#distributed-and-decentralized-networks-in-politics)
