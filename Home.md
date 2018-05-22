@@ -1,28 +1,5 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my productions addressing cryptocurrency and decentralization. Happy reading!
 
-## TABLE OF CONTENTS
-- [DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS](#distributed-and-decentralized-networks-in-politics)
-  * [ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES](#online-advertising--data-collection-and-free-services)
-    + [[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)](#-facebook-x-cambridge-analytica---the-hidden-cost-of-free-services---april-2018--https---mediumcom--bberdah-facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf-)
-    + [[Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)](#-growing-beyond-the-advertising-model-to-achieve-democracy-s-true-potential---april-2018--https---mediumcom--bberdah-growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f-)
-  * [IMPACT OF NETWORK STRUCTURE ON POLITICAL MOVEMENTS](#impact-of-network-structure-on-political-movements)
-    + [[Are distributed networks the key to free us from neo-liberalism? | April 2017](https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5)](#-are-distributed-networks-the-key-to-free-us-from-neo-liberalism----april-2017--https---mediumcom--bberdah-is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5-)
-    + [[Distributed networks: bane of the media and will of the people? | April 2017](https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563)](#-distributed-networks--bane-of-the-media-and-will-of-the-people----april-2017--https---mediumcom--bberdah-distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563-)
-- [CRYPTOCURRENCY-CENTRIC ARTICLES:](#cryptocurrency-centric-articles-)
-  * [OVERVIEW CRYPTO ARTICLES](#overview-crypto-articles)
-    + [[Why are cryptocurrencies better than cash?](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)](#-why-are-cryptocurrencies-better-than-cash---https---mediumcom--bberdah-why-are-cryptocurrencies-better-than-cash-895ad8887b6f-)
-  * [CONTENT DISTRIBUTION PLATFORMS:](#content-distribution-platforms-)
-    + [[Fixing online streaming: from a mafia to an ecosystem with Injii | May 2018](https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3)](#-fixing-online-streaming--from-a-mafia-to-an-ecosystem-with-injii---may-2018--https---mediumcom-datadriveninvestor-fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3-)
-    + [[Howdoo we make social great again? We decentralize it! | May 2018](https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c)](#-howdoo-we-make-social-great-again--we-decentralize-it----may-2018--https---mediumcom--bberdah-howdoo-we-make-social-great-again-we-decentralize-it-be005016893c-)
-    + [[Setting the music industry’s march to the beat of a decentralized TUNE | May 2018](https://medium.com/@BBerdah/setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4)](#-setting-the-music-industry-s-march-to-the-beat-of-a-decentralized-tune---may-2018--https---mediumcom--bberdah-setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4-)
-  * [CRYPTO EXCHANGES & CRYPTO ECOSYSTEM](#crypto-exchanges---crypto-ecosystem)
-    + [[CoinJanitor: the circle of life and death continues, decentralized | May 2018](https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb)](#-coinjanitor--the-circle-of-life-and-death-continues--decentralized---may-2018--https---mediumcom--bberdah-coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb-)
-    + [[Crypto exchanges are getting out of hand, do we need an epiphany? | May 2018](https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b)](#-crypto-exchanges-are-getting-out-of-hand--do-we-need-an-epiphany----may-2018--https---mediumcom-datadriveninvestor-crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b-)
-  * [OTHERS](#others)
-    + [[Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)](#-keep-your-child-s-hands-out-of-the-piggy-bank-with-pigzbe---may-2018--https---mediumcom--bberdah-keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e-)
-- [SATOFOLIO, THE CRYPTOCCURENCY CHATBOT](#satofolio--the-cryptoccurency-chatbot)
-- [WHO AM I? & CONTACT](#who-am-i----contact)
-
 ## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
 
 ### ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES
