@@ -41,5 +41,12 @@ An analysis of the centralizations issues posed by major crypto-exchanges and th
 #### [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)
 Presentation of a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
 
+## SATOFOLIO, THE CRYPTOCCURENCY CHATBOT
+[Sato](https://github.com/Ahirice/sato) is a cryptocurrency chatbot made with Python and Recast.AI(https://recast.ai/) The whole creation process of Sato has been documented, allowing you to easily reproduce him by forking the GitHub repo and Recast.AI bot or reconstructing it yourself.
+
+- [Tutorial #0 - The basics of bot building with Recast.AI](https://recast.ai/blog/build-your-first-bot-with-recast-ai/?utm_source=brice&utm_medium=specialprincessjustine)
+- [SATO Tutorial #1 - Setting up a self-hosted server (ngrok) to let our bot fetch data (crypto prices) from third party APIs.](https://recast.ai/blog/python-cryptobot/?utm_source=brice&utm_medium=specialprincessjustine)
+- [SATO Tutorial #2 - Hosting your server on Heroku using Github](https://recast.ai/blog/github-repo-heroku/?utm_source=brice&utm_medium=specialprincessjustine)
+
 ## WHO AM I? & CONTACT
 Soon
