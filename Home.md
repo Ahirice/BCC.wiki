@@ -42,7 +42,10 @@ An analysis of the centralizations issues posed by major crypto-exchanges and th
 Presentation of a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
 
 ## SATOFOLIO, THE CRYPTOCCURENCY CHATBOT
-[Sato](https://github.com/Ahirice/sato) is a cryptocurrency chatbot made with Python and Recast.AI(https://recast.ai/) The whole creation process of Sato has been documented, allowing you to easily reproduce him by forking the GitHub repo and Recast.AI bot or reconstructing it yourself.
+
+![sato-banner](https://github.com/Ahirice/BCC/blob/master/assets/sato-banner.png?raw=true)
+
+[Sato](https://github.com/Ahirice/sato) is a cryptocurrency chatbot made with Python and [Recast.AI](https://recast.ai/?utm_source=brice&utm_medium=specialprincessjustine) The whole creation process of Sato has been documented, allowing you to easily reproduce him by forking the GitHub repo and Recast.AI bot or reconstructing it yourself.
 
 - [Tutorial #0 - The basics of bot building with Recast.AI](https://recast.ai/blog/build-your-first-bot-with-recast-ai/?utm_source=brice&utm_medium=specialprincessjustine)
 - [SATO Tutorial #1 - Setting up a self-hosted server (ngrok) to let our bot fetch data (crypto prices) from third party APIs.](https://recast.ai/blog/python-cryptobot/?utm_source=brice&utm_medium=specialprincessjustine)
@@ -52,8 +55,9 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 
 <p align="center">
 <a href="https://www.messenger.com/t/satofolio" target="_blank">
-<img border="0" alt="MessengerButton" src="assets/messenger.png">
+<img border="0" alt="MessengerButton" src="https://github.com/Ahirice/BCC/blob/master/assets/messenger.png?raw=true">
 </p>
 
 ## WHO AM I? & CONTACT
+
 Soon
