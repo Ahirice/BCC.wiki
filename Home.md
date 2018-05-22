@@ -1,4 +1,4 @@
-Welcome to the BCC wiki!
+Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my productions addressing cryptocurrency and decentralization. Happy reading!
 
 LINKS
 
@@ -30,4 +30,7 @@ Written during the French Presidential campaign of 2017, this article focuses on
 #### [Crypto exchanges are getting out of hand, do we need an epiphany? | May 2018](https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b)
 
 ### OTHERS
-#### [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)
+#### [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)~
+
+## CONTACT
+Soon
