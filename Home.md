@@ -1,5 +1,19 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my productions addressing cryptocurrency and decentralization. Happy reading!
 
+## TABLE OF CONTENTS
+- [DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS](#distributed-and-decentralized-networks-in-politics)
+  * [ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES](#online-advertising--data-collection-and-free-services)
+  * [IMPACT OF NETWORK STRUCTURE ON POLITICAL MOVEMENTS](#impact-of-network-structure-on-political-movements)
+----
+- [CRYPTOCURRENCY-CENTRIC ARTICLES:](#cryptocurrency-centric-articles-)
+  * [OVERVIEW CRYPTO ARTICLES](#overview-crypto-articles)
+  * [CONTENT DISTRIBUTION PLATFORMS:](#content-distribution-platforms-)
+  * [CRYPTO EXCHANGES & CRYPTO ECOSYSTEM](#crypto-exchanges---crypto-ecosystem)
+  * [OTHERS](#others)
+----
+- [SATOFOLIO, THE CRYPTOCCURENCY CHATBOT](#satofolio--the-cryptoccurency-chatbot)
+- [CONTACT](#contact)
+
 ## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
 
 ### ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES
@@ -70,6 +84,8 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 <img border="0" alt="MessengerButton" src="https://github.com/Ahirice/BCC/blob/master/assets/messenger.png?raw=true">
 </p>
 
-## WHO AM I? & CONTACT
+## CONTACT
 
-Soon
+*[Twitter](https://twitter.com/)
+*[LinkedIn](https://www.linkedin.com/in/briceberdah/)
+*[Medium](https://medium.com/@BBerdah)
