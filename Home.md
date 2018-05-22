@@ -29,6 +29,7 @@ The durable and unsolvable problems caused by advertising giants. The fault do n
 [Are distributed networks the key to free us from neo-liberalism? | April 2017](https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5)
 
 An overview of the impact of adopting a distributed network structure for grassroots political movements.
+
 [Distributed networks: bane of the media and will of the people? | April 2017](https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563)
 
 Written during the French Presidential campaign of 2017, this article focuses on the necessity of decentralization in politics to have sustainable alternatives emerge.
@@ -46,9 +47,11 @@ A quick read looking back at the history of cryptocurrencies and the cypherpunk 
 [Fixing online streaming: from a mafia to an ecosystem with Injii | May 2018](https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3)
 
 Online streaming services are facing more and more criticisms: excessive commission on the videos publisher ads (~50% of the total advertising revenues), unfair and unclear moderation policy, copyright enforcement... An overview of how Injii's intend to turn the mafia into a neatly organized and structured ecosystem.
+
 [Howdoo we make social great again? We decentralize it! | May 2018](https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c)
 
 The Cambridge Analytica scandal made the general population aware of the massive political and personal issue that arise once their personal data is collected, aggreagted at scale and sold to potentially anyone. Where do we go from here? We build the social networks of tomorrow, where this kind of behavior is not possible: HowDoo.
+
 [Setting the music industry’s march to the beat of a decentralized TUNE | May 2018](https://medium.com/@BBerdah/setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4)
 
 The music industry is ripe with fraud, abuses and simply archaic though processes. While the old world is fighting to preserve its fleeting clientele, ethereum-based projects such as Tune are honing pragmatic their alternative.
@@ -58,6 +61,7 @@ The music industry is ripe with fraud, abuses and simply archaic though processe
 [CoinJanitor: the circle of life and death continues, decentralized | May 2018](https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb)
 
 What happens when crypto projects fail and are no longer maintained? Currently: a slow disappearance. With CoiJanitor? A structured farewell organized by the community: the is coin bought-out, the underlying blockchain decommissioned and the code of the project is made accessible in an open-source blockchain library.
+
 [Crypto exchanges are getting out of hand, do we need an epiphany? | May 2018](https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b)
 
 An analysis of the centralizations issues posed by major crypto-exchanges and the need for a strong decentralized exchanges offering. Could Epiphany's ICO-less compliance-focused approach be the successful one?
