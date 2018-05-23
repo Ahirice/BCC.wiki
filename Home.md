@@ -33,9 +33,9 @@ An overview of the impact of adopting a distributed network structure for grassr
 
 Written during the French Presidential campaign of 2017, this article focuses on the necessity of decentralization in politics to have sustainable alternatives emerge.
 
-## CRYPTOCURRENCY-CENTRIC ARTICLES
+## PROJECT AND TOKEN ANALYSES
 
-### OVERVIEW CRYPTO ARTICLES
+### MARKET OVERVIEW/SENTIMENT ARTICLES
 
 <a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
 <img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true">
@@ -44,7 +44,7 @@ Written during the French Presidential campaign of 2017, this article focuses on
 
 A quick read looking back at the history of cryptocurrencies and the cypherpunk movement to clearly understand the edge of decentralization. I also provide several starting resources for cryptocurrencies beginners at the end.
 
-### CONTENT DISTRIBUTION PLATFORMS:
+### CONTENT DISTRIBUTION PLATFORMS
 
 <a href="https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3" target="_blank">
 <img border="0" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true">
