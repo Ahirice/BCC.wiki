@@ -3,15 +3,16 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 ## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
 
 ### ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES
+<p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true">
+<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
 
 [Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
 
 An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
 
-<a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
-<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
+<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
 
 [Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
 
@@ -19,15 +20,15 @@ The durable and unsolvable problems caused by advertising giants. The fault do n
 
 ### IMPACT OF NETWORK STRUCTURE ON POLITICAL MOVEMENTS
 
-<a href="https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5" target="_blank">
-<img border="0" alt="DistributedNetwork" src="https://github.com/Ahirice/BCC/blob/master/assets/3-distributed.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5" target="_blank">
+<img border="0" alt="DistributedNetwork" src="https://github.com/Ahirice/BCC/blob/master/assets/3-distributed.jpg?raw=true"></p>
 
 [Are distributed networks the key to free us from neo-liberalism? | April 2017](https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5)
 
 An overview of the impact of adopting a distributed network structure for grassroots political movements.
 
-<a href="https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/4-distributed2.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563" target="_blank">
+<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/4-distributed2.jpg?raw=true"></p>
 
 [Distributed networks: bane of the media and will of the people? | April 2017](https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563)
 
@@ -37,8 +38,8 @@ Written during the French Presidential campaign of 2017, this article focuses on
 
 ### MARKET OVERVIEW/SENTIMENT ARTICLES
 
-<a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
-<img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
+<img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
 
 [Why are cryptocurrencies better than cash?](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)
 
@@ -46,22 +47,22 @@ A quick read looking back at the history of cryptocurrencies and the cypherpunk 
 
 ### CONTENT DISTRIBUTION PLATFORMS
 
-<a href="https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3" target="_blank">
-<img border="0" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true">
+<p align="center"><a href="https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3" target="_blank">
+<img border="0" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true"></p>
 
 [Fixing online streaming: from a mafia to an ecosystem with Injii | May 2018](https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3)
 
 Online streaming services are facing more and more criticisms: excessive commission on the videos publisher ads (~50% of the total advertising revenues), unfair and unclear moderation policy, copyright enforcement... An overview of how Injii's intend to turn the mafia into a neatly organized and structured ecosystem.
 
-<a href="https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c" target="_blank">
-<img border="0" alt="HowDoo" src="https://github.com/Ahirice/BCC/blob/master/assets/7-howdoo.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c" target="_blank">
+<img border="0" alt="HowDoo" src="https://github.com/Ahirice/BCC/blob/master/assets/7-howdoo.jpg?raw=true"></p>
 
 [Howdoo we make social great again? We decentralize it! | May 2018](https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c)
 
 The Cambridge Analytica scandal made the general population aware of the massive political and personal issue that arise once their personal data is collected, aggreagted at scale and sold to potentially anyone. Where do we go from here? We build the social networks of tomorrow, where this kind of behavior is not possible: HowDoo.
 
-<a href="https://medium.com/@BBerdah/setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4" target="_blank">
-<img border="0" alt="TUNE" src="https://github.com/Ahirice/BCC/blob/master/assets/8-tune.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4" target="_blank">
+<img border="0" alt="TUNE" src="https://github.com/Ahirice/BCC/blob/master/assets/8-tune.jpg?raw=true"></p>
 
 [Setting the music industry’s march to the beat of a decentralized TUNE | May 2018](https://medium.com/@BBerdah/setting-the-music-industrys-march-to-the-beat-of-a-decentralized-tune-dd0bd8605ce4)
 
@@ -69,15 +70,15 @@ The music industry is ripe with fraud, abuses and simply archaic though processe
 
 ### CRYPTO EXCHANGES & CRYPTO ECOSYSTEM
 
-<a href="https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb" target="_blank">
-<img border="0" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb" target="_blank">
+<img border="0" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true"></p>
 
 [CoinJanitor: the circle of life and death continues, decentralized | May 2018](https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb)
 
 What happens when crypto projects fail and are no longer maintained? Currently: a slow disappearance. With CoiJanitor? A structured farewell organized by the community: the is coin bought-out, the underlying blockchain decommissioned and the code of the project is made accessible in an open-source blockchain library.
 
-<a href="https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b" target="_blank">
-<img border="0" alt="Epiphany" src="https://github.com/Ahirice/BCC/blob/master/assets/10-epiphany.jpg?raw=true">
+<p align="center"><a href="https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b" target="_blank">
+<img border="0" alt="Epiphany" src="https://github.com/Ahirice/BCC/blob/master/assets/10-epiphany.jpg?raw=true"></p>
 
 [Crypto exchanges are getting out of hand, do we need an epiphany? | May 2018](https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b)
 
@@ -85,8 +86,8 @@ An analysis of the centralizations issues posed by major crypto-exchanges and th
 
 ### OTHERS
 
-<a href="https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e" target="_blank">
-<img border="0" alt="Pigzbe" src="https://github.com/Ahirice/BCC/blob/master/assets/11-pizgbe.jpg?raw=true">
+<p align="center"><a href="https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e" target="_blank">
+<img border="0" alt="Pigzbe" src="https://github.com/Ahirice/BCC/blob/master/assets/11-pizgbe.jpg?raw=true"></p>
 
 [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)
 
