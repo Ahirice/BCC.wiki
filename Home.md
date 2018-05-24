@@ -115,6 +115,6 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 
 ## CONTACT
 
-|  ![medium](https://github.com/Ahirice/BCC/blob/master/assets/icons/medium.png?raw=true) | ![twitter](https://github.com/Ahirice/BCC/blob/master/assets/icons/twitter.png?raw=true) | ![linkedin](https://github.com/Ahirice/BCC/blob/master/assets/icons/linkedin.png?raw=true)  | ![btc](https://github.com/Ahirice/BCC/blob/master/assets/icons/btc.jpg?raw=true) | ![neo](https://github.com/Ahirice/BCC/blob/master/assets/icons/neo.jpg?raw=true) | ![eth](https://github.com/Ahirice/BCC/blob/master/assets/icons/eth.jpg?raw=true) |
-|  ------ | ------ | ------ | ------ | ------ | ------ |
-|    [MEDIUM](https://medium.com/@bberdah)   |   [TWITTER](https://twitter.com/BBerdah)   |   [LINKEDIN](https://www.linkedin.com/in/briceberdah/)   |   [ALTCOINTALKS](https://www.altcoinstalks.com/index.php?action=refferals;refferedby=24683)   |   [NEO](https://neotracker.io/address/AL8so8cUWapjSfMiwD7qy52fBGcBTG6XVe)   |   [ETH](https://etherscan.io/address/0x283cd542b2e636fdd8696bcc3d8fc18cf76a0172)   |
+|  ![medium](https://github.com/Ahirice/BCC/blob/master/assets/icons/medium.png?raw=true) | ![twitter](https://github.com/Ahirice/BCC/blob/master/assets/icons/twitter.png?raw=true) | ![linkedin](https://github.com/Ahirice/BCC/blob/master/assets/icons/linkedin.png?raw=true)  | ![neo](https://github.com/Ahirice/BCC/blob/master/assets/icons/neo.jpg?raw=true) | ![eth](https://github.com/Ahirice/BCC/blob/master/assets/icons/eth.jpg?raw=true) |
+|  ------ | ------ | ------ | ------ | ------ |
+|    [MEDIUM](https://medium.com/@bberdah)   |   [TWITTER](https://twitter.com/BBerdah)   |   [LINKEDIN](https://www.linkedin.com/in/briceberdah/)   |   [NEO](https://neotracker.io/address/AL8so8cUWapjSfMiwD7qy52fBGcBTG6XVe)   |   [ETH](https://etherscan.io/address/0x283cd542b2e636fdd8696bcc3d8fc18cf76a0172)   |
