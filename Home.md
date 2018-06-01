@@ -18,7 +18,7 @@ An overview of the individual and societal consequences of the current free supp
 
 The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
 
-### IMPACT OF THE NETWORK STRUCTURE ON POLITICAL MOVEMENTS
+### NETWORK STRUCTURE AND POLITICAL MOVEMENTS
 
 <p align="center"><a href="https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5" target="_blank">
 <img border="0" alt="DistributedNetwork" src="https://github.com/Ahirice/BCC/blob/master/assets/3-distributed.jpg?raw=true"></p>
