@@ -2,7 +2,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 ## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
 
-### ONLINE ADVERTISING, DATA COLLECTION AND FREE SERVICES
+### ONLINE ADVERTISING AND FREE SERVICES
 <p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
 <img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
@@ -18,7 +18,7 @@ An overview of the individual and societal consequences of the current free supp
 
 The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
 
-### IMPACT OF NETWORK STRUCTURE ON POLITICAL MOVEMENTS
+### IMPACT OF THE NETWORK STRUCTURE ON POLITICAL MOVEMENTS
 
 <p align="center"><a href="https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5" target="_blank">
 <img border="0" alt="DistributedNetwork" src="https://github.com/Ahirice/BCC/blob/master/assets/3-distributed.jpg?raw=true"></p>
@@ -36,7 +36,7 @@ Written during the French Presidential campaign of 2017, this article focuses on
 
 ## PROJECT AND TOKEN ANALYSES
 
-### MARKET OVERVIEW/SENTIMENT ARTICLES
+### MARKET OVERVIEW
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
 <img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
@@ -68,7 +68,7 @@ The Cambridge Analytica scandal made the general population aware of the massive
 
 The music industry is ripe with fraud, abuses and simply archaic though processes. While the old world is fighting to preserve its fleeting clientele, ethereum-based projects such as Tune are honing pragmatic their alternative.
 
-### CRYPTO EXCHANGES & CRYPTO ECOSYSTEM
+### CRYPTO EXCHANGES AND ECOSYSTEM
 
 <p align="center"><a href="https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb" target="_blank">
 <img border="0" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true"></p>
@@ -100,7 +100,7 @@ Transparency for non-profits is a stimulating ideal, but it's hard to execute. C
 
 Presentation of a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
 
-## SATOFOLIO, THE CRYPTOCCURENCY CHATBOT
+## SATOFOLIO THE CRYPTOCCURENCY CHATBOT
 
 <p align="center">
 <a href="https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato" target="_blank">
