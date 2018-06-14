@@ -122,6 +122,6 @@ Presentation of a creative and user-friendly cryptocurrency to help children's l
 
 ## CONTACT
 
-|  ![medium](https://github.com/Ahirice/BCC/blob/master/assets/icons/medium.png?raw=true) | ![twitter](https://github.com/Ahirice/BCC/blob/master/assets/icons/twitter.png?raw=true) | ![linkedin](https://github.com/Ahirice/BCC/blob/master/assets/icons/linkedin.png?raw=true)  |
+|  ![medium](https://github.com/Ahirice/BCC/blob/master/assets/icons/medium.jpg?raw=true) | ![twitter](https://github.com/Ahirice/BCC/blob/master/assets/icons/twitter.png?raw=true) | ![linkedin](https://github.com/Ahirice/BCC/blob/master/assets/icons/linkedin.png?raw=true)  |
 |  ------ | ------ | ------ |
 |    [MEDIUM](https://medium.com/@bberdah)   |   [TWITTER](https://twitter.com/BBerdah)   |   [LINKEDIN](https://www.linkedin.com/in/briceberdah/)   |
