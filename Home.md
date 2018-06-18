@@ -98,7 +98,14 @@ Transparency for non-profits is a stimulating ideal, but it's hard to execute. C
 
 [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)
 
-Presentation of a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
+Presenting a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
+
+<p align="center"><a href="https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde" target="_blank">
+<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/1100/1*kyMhkHJzdLsKcRZzvff8QA.jpeg"></p>
+
+[Providing financial services and support to unbanked farmers who got let down by fiat currencies with EthicHub | June2018](https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde)
+
+The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
 ## SATOFOLIO THE CRYPTOCCURENCY CHATBOT
 
