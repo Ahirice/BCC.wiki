@@ -47,6 +47,13 @@ A quick read looking back at the history of cryptocurrencies and the cypherpunk 
 
 ### CONTENT DISTRIBUTION PLATFORMS
 
+<p align="center"><a href="https://medium.com/@BBerdah/hilo-the-place-where-the-crypto-community-can-learn-share-and-grow-7074401e9d3a3" target="_blank">
+<img border="0" alt="Injii" src="https://cdn-images-1.medium.com/max/1100/1*jV070inm3_8xcWoQVMBccQ.png"></p>
+
+[Hilo, the place where the crypto community can learn, share and grow? | June 2018](https://medium.com/@BBerdah/hilo-the-place-where-the-crypto-community-can-learn-share-and-grow-7074401e9d3a)
+
+The cryptocurrency community is in need of reliable services to grow and exchange; its own, made with its tech. Will Hilo be that place?
+
 <p align="center"><a href="https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3" target="_blank">
 <img border="0" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true"></p>
 
