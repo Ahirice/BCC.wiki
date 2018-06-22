@@ -5,7 +5,7 @@
   * [CONTENT DISTRIBUTION PLATFORMS](#content-distribution-platforms)
   * [CRYPTO EXCHANGES AND ECOSYSTEM](#crypto-exchanges-and-ecosystem)
   * [OTHERS](#others)
-- [ONLINE ADVERTISING AND FREE SERVICES](#online-advertising-and-free-services)
+- [FREE SERVICES AND THEIR POLITICAL IMPACTS](#free-services-and-their-political-impacts)
 - [SATOFOLIO THE CRYPTOCURRENCY CHATBOT](#satofolio-the-cryptocurrency-chatbot)
 - [CONTACT](#contact)
 
