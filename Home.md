@@ -80,9 +80,8 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
-## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
+## "FREE" SERVICES AND THEIR POLITICAL IMPACT
 
-### ONLINE ADVERTISING AND FREE SERVICES
 <p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
 <img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
