@@ -1,42 +1,6 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
-## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
-
-### ONLINE ADVERTISING AND FREE SERVICES
-<p align="center">
-<a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
-
-[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
-
-An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
-
-<p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
-<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
-
-[Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
-
-The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
-
-### NETWORK STRUCTURE AND POLITICAL MOVEMENTS
-
-<p align="center"><a href="https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5" target="_blank">
-<img border="0" alt="DistributedNetwork" src="https://github.com/Ahirice/BCC/blob/master/assets/3-distributed.jpg?raw=true"></p>
-
-[Are distributed networks the key to free us from neo-liberalism? | April 2017](https://medium.com/@BBerdah/is-the-world-ready-for-the-shakedown-of-bottom-up-politics-98c585048db5)
-
-An overview of the impact of adopting a distributed network structure for grassroots political movements.
-
-<p align="center"><a href="https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/4-distributed2.jpg?raw=true"></p>
-
-[Distributed networks: bane of the media and will of the people? | April 2017](https://medium.com/@BBerdah/distributed-networks-in-politics-bane-of-the-media-and-will-of-the-people-5fadcec44563)
-
-Written during the French Presidential campaign of 2017, this article focuses on the necessity of decentralization in politics to have sustainable alternatives emerge.
-
-## PROJECT AND TOKEN ANALYSES
-
-### MARKET OVERVIEW
+## MARKET OVERVIEW
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
 <img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
@@ -44,6 +8,8 @@ Written during the French Presidential campaign of 2017, this article focuses on
 [Why are cryptocurrencies better than cash?](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)
 
 A quick read looking back at the history of cryptocurrencies and the cypherpunk movement to clearly understand the edge of decentralization. I also provide several starting resources for cryptocurrencies beginners at the end.
+
+## PROJECT AND TOKEN ANALYSES
 
 ### CONTENT DISTRIBUTION PLATFORMS
 
@@ -114,7 +80,25 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
-## SATOFOLIO THE CRYPTOCCURENCY CHATBOT
+## DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS
+
+### ONLINE ADVERTISING AND FREE SERVICES
+<p align="center">
+<a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
+<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
+
+[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
+
+An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
+
+<p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
+<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
+
+[Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
+
+The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
+
+## SATOFOLIO THE CRYPTOCURRENCY CHATBOT
 
 <p align="center">
 <a href="https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato" target="_blank">
