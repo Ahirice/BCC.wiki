@@ -5,7 +5,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
 <img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
 
-[Why are cryptocurrencies better than cash?](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)
+[Why are cryptocurrencies better than cash? | May 2018](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)
 
 A quick read looking back at the history of cryptocurrencies and the cypherpunk movement to clearly understand the edge of decentralization. I also provide several starting resources for cryptocurrencies beginners at the end.
 
