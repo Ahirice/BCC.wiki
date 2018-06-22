@@ -1,15 +1,12 @@
 ## TABLE OF CONTENTS
 
-- [Distributed and Decentralized Networks in Politics](#distributed-and-decentralized-networks-in-politics)
-  * [Online Advertising and Free Services](#online-advertising-and-free-services)
-  * [Network structure and political movements](#network-structure-and-political-movements)
-----
-- [Projects and Tokens Analyses](#project-and-token-analyses)
-  * [Market Overview](#market-overview)
-  * [Content Distribution Platforms](#content-distribution-platforms)
-  * [Crypto Exchanges & Ecosystem](#crypto-exchanges-and-ecosystem)
-  * [Others](#others)
-----
-- [Satofolio, The Cryptocurrency Chatbot](#satofolio-the-cryptoccurency-chatbot)
-- [Contact](#contact)
+- [MARKET OVERVIEW](#market-overview)
+- [PROJECT AND TOKEN ANALYSES](#project-and-token-analyses)
+  * [CONTENT DISTRIBUTION PLATFORMS](#content-distribution-platforms)
+  * [CRYPTO EXCHANGES AND ECOSYSTEM](#crypto-exchanges-and-ecosystem)
+  * [OTHERS](#others)
+- [DISTRIBUTED AND DECENTRALIZED NETWORKS IN POLITICS](#distributed-and-decentralized-networks-in-politics)
+  * [ONLINE ADVERTISING AND FREE SERVICES](#online-advertising-and-free-services)
+- [SATOFOLIO THE CRYPTOCURRENCY CHATBOT](#satofolio-the-cryptocurrency-chatbot)
+- [CONTACT](#contact)
 
