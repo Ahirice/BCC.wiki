@@ -57,14 +57,14 @@ What happens when crypto projects fail and are no longer maintained? Currently: 
 
 An analysis of the centralizations issues posed by major crypto-exchanges and the need for a strong decentralized exchanges offering. Could Epiphany's ICO-less compliance-focused approach be the successful one?
 
+### FINANCIAL SERVICES
+
 <p align="center"><a href="https://medium.com/@BBerdah/how-to-restore-public-trust-in-charities-509cb751b1d6" target="_blank">
 <img border="0" alt="Vantage" src="https://github.com/Ahirice/BCC/blob/master/assets/12-vantage.png?raw=true"></p>
 
 [How to restore public trust in charities? Give them a hands-on framework to achieve transparency with Vantage | June 2018](https://medium.com/@BBerdah/how-to-restore-public-trust-in-charities-509cb751b1d6)
 
 Transparency for non-profits is a stimulating ideal, but it's hard to execute. Could a dedicated token help them update their internal software to match the expectations of a modern audience?
-
-### FINANCIAL SERVICES
 
 <p align="center"><a href="https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e" target="_blank">
 <img border="0" alt="Pigzbe" src="https://github.com/Ahirice/BCC/blob/master/assets/11-pizgbe.jpg?raw=true"></p>
