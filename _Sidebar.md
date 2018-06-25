@@ -5,7 +5,7 @@
 - [PROJECT AND TOKEN ANALYSES](#project-and-token-analyses)
   * [CONTENT DISTRIBUTION PLATFORMS](#content-distribution-platforms)
   * [CRYPTO EXCHANGES AND ECOSYSTEM](#crypto-exchanges-and-ecosystem)
-  * [OTHERS](#others)
+  * [FINANCIAL SERVICES](#financial-services)
 ----
 - [FREE SERVICES AND THEIR POLITICAL IMPACT](#free-services-and-their-political-impact)
 ----
