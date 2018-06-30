@@ -1,5 +1,11 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
+## MUST READ
+
+[The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
+
+Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
+
 ## MARKET OVERVIEW
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
