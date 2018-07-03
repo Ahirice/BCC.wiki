@@ -1,6 +1,6 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
-## MUST READ
+## Must Read
 
 <p align="center"><a href="https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6" target="_blank">
 <img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png"></p>
@@ -9,7 +9,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 Decentralize everything! But wait, what does it even mean? Essentially it's the dawn of a new world order. No biggie really, but enough to be worth 12 min of your time to get what is happening.
 
-## MARKET OVERVIEW
+## Market Overview
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
 <img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
@@ -18,9 +18,11 @@ Decentralize everything! But wait, what does it even mean? Essentially it's the 
 
 A quick read looking back at the history of cryptocurrencies and the cypherpunk movement to clearly understand the edge of decentralization. I also provide several starting resources for cryptocurrencies beginners at the end.
 
-## PROJECT AND TOKEN ANALYSES
+## Crypto Projects Analyses
 
-### CONTENT DISTRIBUTION PLATFORMS
+_Note: All the article in this section were written for a token-based compensation through [Bounty0X](https://bounty0x.io/). I'm still very selective with which project I cover, and I have an entire liberty in what I write in these articles._
+
+### Content Distribution Platform
 
 <p align="center"><a href="https://medium.com/@BBerdah/hilo-the-place-where-the-crypto-community-can-learn-share-and-grow-7074401e9d3a3" target="_blank">
 <img border="0" alt="Injii" src="https://cdn-images-1.medium.com/max/1100/1*jV070inm3_8xcWoQVMBccQ.png"></p>
@@ -50,7 +52,7 @@ The Cambridge Analytica scandal made the general population aware of the massive
 
 The music industry is ripe with fraud, abuses and simply archaic though processes. While the old world is fighting to preserve its fleeting clientele, ethereum-based projects such as Tune are honing pragmatic their alternative.
 
-### CRYPTO EXCHANGES AND ECOSYSTEM
+### Crypto Exchanges and Ecosystem
 
 <p align="center"><a href="https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb" target="_blank">
 <img border="0" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true"></p>
@@ -66,7 +68,7 @@ What happens when crypto projects fail and are no longer maintained? Currently: 
 
 An analysis of the centralizations issues posed by major crypto-exchanges and the need for a strong decentralized exchanges offering. Could Epiphany's ICO-less compliance-focused approach be the successful one?
 
-### FINANCIAL SERVICES
+### Financial Services
 
 <p align="center"><a href="https://medium.com/@BBerdah/how-to-restore-public-trust-in-charities-509cb751b1d6" target="_blank">
 <img border="0" alt="Vantage" src="https://github.com/Ahirice/BCC/blob/master/assets/12-vantage.png?raw=true"></p>
@@ -89,13 +91,13 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
-## THE NATION AS A SERVICE
+## The Nation as a Service (NaaS)
 
 [The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
 
 Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
 
-## FREE SERVICES AND THEIR POLITICAL IMPACT
+## Free Services and their political impacts
 
 <p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
@@ -112,7 +114,7 @@ An overview of the individual and societal consequences of the current free supp
 
 The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
 
-## SATOFOLIO THE CRYPTOCURRENCY CHATBOT
+## Satofololio the cryptocurrency chatbot
 
 <p align="center">
 <a href="https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato" target="_blank">
@@ -132,7 +134,7 @@ The durable and unsolvable problems caused by advertising giants. The fault do n
 <img border="0" alt="MessengerButton" src="https://github.com/Ahirice/BCC/blob/master/assets/messenger.png?raw=true">
 </p>
 
-## CONTACT
+## Contact
 
 |  ![medium](https://github.com/Ahirice/BCC/blob/master/assets/icons/medium.jpg?raw=true) | ![twitter](https://github.com/Ahirice/BCC/blob/master/assets/icons/twitter.png?raw=true) | ![linkedin](https://github.com/Ahirice/BCC/blob/master/assets/icons/linkedin.png?raw=true)  |
 |  ------ | ------ | ------ |
