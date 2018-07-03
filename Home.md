@@ -91,7 +91,7 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
-## The Nation as a Service (NaaS)
+## The Nation as a Service
 
 [The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
 
