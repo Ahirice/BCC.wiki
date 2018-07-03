@@ -20,7 +20,7 @@ A quick read looking back at the history of cryptocurrencies and the cypherpunk 
 
 ## Crypto Projects Analyses
 
-_Note: All the articles in this section were written for a token-based compensation through [Bounty0X](https://bounty0x.io/). I'm still very selective with which project I cover, and I have an entire liberty in what I write in these articles._
+_Note: All the articles in this section were written for a token-based compensation through [Bounty0X](https://bounty0x.io/). I'm still very selective (I take ~ 1 out 30 bounties I find) with which project I cover, and I have an entire liberty in what I write in these articles._
 
 ### Content Distribution Platform
 
