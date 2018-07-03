@@ -2,12 +2,12 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 ## MUST READ
 
-<p align="center"><a href="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png" target="_blank">
-<img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
+<p align="center"><a href="https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6" target="_blank">
+<img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png"></p>
 
 [Why Decentralization matters? A 12 min overview for the layman | July 2018](https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6)
 
-Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
+Decentralize everything! But wait, what does it even mean? Essentially it's the dawn of a new world order. No biggie really, but enough to be worth 12 min of your time to get what is happening.
 
 ## MARKET OVERVIEW
 
