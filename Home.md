@@ -2,7 +2,10 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 ## MUST READ
 
-[The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
+<p align="center"><a href="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png" target="_blank">
+<img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
+
+[Why Decentralization matters? A 12 min overview for the layman | July 2018](https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6)
 
 Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
 
@@ -85,6 +88,12 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 [Providing financial services and support to unbanked farmers who got let down by fiat currencies with EthicHub | June2018](https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde)
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
+
+## THE NATION AS A SERVICE
+
+[The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
+
+Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
 
 ## FREE SERVICES AND THEIR POLITICAL IMPACT
 
