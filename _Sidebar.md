@@ -8,7 +8,7 @@
   * [Crypto Exchanges and Ecosystem](#crypto-exchanges-and-ecosystem)
   * [Financial Services](#financial-services)
 ----
-- [The Nation as a Service (NaaS)](#the-nation-as-a-service--naas-)
+- [The Nation as a Service (NaaS)](#the-nation-as-a-service)
 - [Free Services and their political impacts](#free-services-and-their-political-impacts)
 ----
 - [Satofololio the cryptocurrency chatbot](#satofololio-the-cryptocurrency-chatbot)
