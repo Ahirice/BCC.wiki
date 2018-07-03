@@ -1,17 +1,18 @@
 ## TABLE OF CONTENTS
 
-- [MUST READ](#must-read)
-- [MARKET OVERVIEW](#market-overview)
+- [Must Read](#must-read)
+- [Market Overview](#market-overview)
 ----
-- [PROJECT AND TOKEN ANALYSES](#project-and-token-analyses)
-  * [CONTENT DISTRIBUTION PLATFORMS](#content-distribution-platforms)
-  * [CRYPTO EXCHANGES AND ECOSYSTEM](#crypto-exchanges-and-ecosystem)
-  * [FINANCIAL SERVICES](#financial-services)
+- [Crypto Projects Analyses](#crypto-projects-analyses)
+  * [Content Distribution Platform](#content-distribution-platform)
+  * [Crypto Exchanges and Ecosystem](#crypto-exchanges-and-ecosystem)
+  * [Financial Services](#financial-services)
 ----
-- [THE NATION AS A SERVICE](#the-nation-as-a-service)
-- [FREE SERVICES AND THEIR POLITICAL IMPACT](#free-services-and-their-political-impact)
+- [The Nation as a Service (NaaS)](#the-nation-as-a-service--naas-)
+- [Free Services and their political impacts](#free-services-and-their-political-impacts)
 ----
-- [SATOFOLIO THE CRYPTOCURRENCY CHATBOT](#satofolio-the-cryptocurrency-chatbot)
+- [Satofololio the cryptocurrency chatbot](#satofololio-the-cryptocurrency-chatbot)
 ----
-- [CONTACT](#contact)
+- [Contact](#contact)
+
 
