@@ -9,6 +9,13 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 Decentralize everything! But wait, what does it even mean? Essentially it's the dawn of a new world order. No biggie really, but enough to be worth 12 min of your time to get what is happening.
 
+<p align="center"><a href="https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2" target="_blank">
+<img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*7JC8j0pujpl_4RMraCSS-A.jpeg"></p>
+
+[The Hitchhiker’s Guide to Crypto Bullshit: How to spot a shitcoin? | July 2018](https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2)
+
+How to do a proper research on a cryptocurrency project? From the team to the token economics I give you some tricks to make sure your investments are as sound as they can be.
+
 ## Market Overview
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
