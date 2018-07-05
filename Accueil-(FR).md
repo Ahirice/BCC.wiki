@@ -1,6 +1,6 @@
 Bievenenue sur le BCC – Brice’s Crypto Compendium. Je compile ici toutes mes publications FR de manière structurée pour en faciliter la découverte.
 
-[English only? Don't worry I got your back!](https://github.com/Ahirice/BCC/wiki/Home)
+[English only? Don't worry I've got your back!](https://github.com/Ahirice/BCC/wiki/Home)
 
 ## VULGARISAITON CRYPTO
 
