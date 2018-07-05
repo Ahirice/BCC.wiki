@@ -1,5 +1,7 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
+[Tu parles Français ? On se retrouve ici cher compatriote](https://github.com/Ahirice/BCC/wiki/Accueil-(FR))
+
 ## Must Read
 
 <p align="center"><a href="https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6" target="_blank">
