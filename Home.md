@@ -102,9 +102,16 @@ The price of cash varies around the world, and the most impoverished countries p
 
 ## The Nation as a Service
 
+<p align="center">
+<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/2000/1*URJ7WiOt1cBQMyvv1KTVog.jpeg"></p>
+
 [The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
 
 Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
+
+[The Nation as a Service and its fractional citizenship— a good idea? | July 2018](https://medium.com/@BBerdah/the-nation-as-a-service-and-its-fractional-citizenship-a-good-idea-65f66c58c165)
+
+The rise of the Nation as a Service is an underlying trend forcing a paradigm shift. There is but one question left to answer: is it for the better?
 
 ## Free Services and their political impacts
 
