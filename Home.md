@@ -1,6 +1,6 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
-[Tu parles Français ? On se retrouve ici cher compatriote](https://github.com/Ahirice/BCC/wiki/Accueil-(FR))
+[Tu parles Français ? On se retrouve ici cher compatriote](https://ecocrypto.fr)
 
 ## Must Read
 
