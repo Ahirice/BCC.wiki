@@ -25,6 +25,36 @@ How do we go from metal-backed currencies to Bitcoin? It's a journey starting wi
 
 How to do a proper research on a cryptocurrency project? From the team to the token economics I give you some tricks to make sure your investments are as sound as they can be.
 
+## The Nation as a Service
+
+<p align="center">
+<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/2000/1*URJ7WiOt1cBQMyvv1KTVog.jpeg"></p>
+
+[The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
+
+Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
+
+[The Nation as a Service and its fractional citizenship— a good idea? | July 2018](https://medium.com/@BBerdah/the-nation-as-a-service-and-its-fractional-citizenship-a-good-idea-65f66c58c165)
+
+The rise of the Nation as a Service is an underlying trend forcing a paradigm shift. There is but one question left to answer: is it for the better?
+
+## Privacy and Online Advertising
+
+<p align="center">
+<a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
+<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
+
+[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
+
+An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
+
+<p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
+<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
+
+[Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
+
+The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
+
 ## Market Overview
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
@@ -106,36 +136,6 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 [Providing financial services and support to unbanked farmers who got let down by fiat currencies with EthicHub | June2018](https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde)
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
-
-## The Nation as a Service
-
-<p align="center">
-<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/2000/1*URJ7WiOt1cBQMyvv1KTVog.jpeg"></p>
-
-[The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
-
-Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
-
-[The Nation as a Service and its fractional citizenship— a good idea? | July 2018](https://medium.com/@BBerdah/the-nation-as-a-service-and-its-fractional-citizenship-a-good-idea-65f66c58c165)
-
-The rise of the Nation as a Service is an underlying trend forcing a paradigm shift. There is but one question left to answer: is it for the better?
-
-## Free Services and their political impacts
-
-<p align="center">
-<a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
-
-[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
-
-An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
-
-<p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
-<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
-
-[Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
-
-The durable and unsolvable problems caused by advertising giants. The fault do not lie in the actors, it's a structural problem. How can a democracy be possible with the GAFAMs?
 
 ## Satofololio the cryptocurrency chatbot
 
