@@ -1,6 +1,6 @@
 ## TABLE OF CONTENTS
 
-- [Must Read](#must-read)
+- [The Crypto Onboarding Kit](#the-crypto-onboardking-kit)
 - [Market Overview](#market-overview)
 ----
 - [Crypto Projects Analyses](#crypto-projects-analyses)
