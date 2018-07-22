@@ -2,7 +2,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 
 [Tu parles Français ? On se retrouve ici cher compatriote](https://ecocrypto.fr)
 
-## Must Read
+## The Crypto Onboarding Kit
 
 <p align="center"><a href="https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6" target="_blank">
 <img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png"></p>
