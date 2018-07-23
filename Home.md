@@ -5,7 +5,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 ## The Crypto Onboarding Kit
 
 <p align="center"><a href="https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6" target="_blank">
-<img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png"></p>
+<img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*jtFwa3Yglxk2X470IaGErA.png"></p>
 
 [Why Decentralization matters? A 12 min overview for the layman | July 2018](https://medium.com/coinmonks/why-decentralization-matters-a-12-min-overview-for-the-layman-6ec572d35af6)
 
@@ -19,7 +19,7 @@ Decentralize everything! But wait, what does it even mean? Essentially it's the 
 How do we go from metal-backed currencies to Bitcoin? It's a journey starting with forgetting the fairy tales we've heard about bartering. Then, we can consider the upcoming monetary innovations.
 
 <p align="center"><a href="https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2" target="_blank">
-<img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*7JC8j0pujpl_4RMraCSS-A.jpeg"></p>
+<img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*7JC8j0pujpl_4RMraCSS-A.jpeg"></p>
 
 [The Hitchhiker’s Guide to Crypto Bullshit: How to spot a shitcoin? | July 2018](https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2)
 
@@ -28,11 +28,11 @@ How to do a proper research on a cryptocurrency project? From the team to the to
 ## The Nation as a Service
 
 <p align="center">
-<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/2000/1*URJ7WiOt1cBQMyvv1KTVog.jpeg"></p>
+<img height="200" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/2000/1*URJ7WiOt1cBQMyvv1KTVog.jpeg"></p>
 
 [The demise of Nation States: Introducing the Nation as a Service (NaaS) | June 2018](https://medium.com/@BBerdah/the-demise-of-nation-states-introducing-the-nation-as-a-service-naas-ef3bf9f494e3)
 
-Considering the the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
+Considering the progressive disengagement of the nation states from state affairs, what will fill the void? Let me introduce a framework to read the post-nation world: **the Nation as a Service (NaaS)**: the emergence of digital nation offering new services and **citizenship portability**.
 
 [The Nation as a Service and its fractional citizenship— a good idea? | July 2018](https://medium.com/@BBerdah/the-nation-as-a-service-and-its-fractional-citizenship-a-good-idea-65f66c58c165)
 
@@ -42,14 +42,14 @@ The rise of the Nation as a Service is an underlying trend forcing a paradigm sh
 
 <p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
-<img border="0" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
+<img height="200" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
 
 [Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
 
 An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
 
 <p align="center"><a href="https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f" target="_blank">
-<img border="0" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
+<img height="200" alt="AdvertisingModel" src="https://github.com/Ahirice/BCC/blob/master/assets/2-advertisingmodel.jpg?raw=true"></p>
 
 [Growing beyond the advertising model to achieve democracy’s true potential | April 2018](https://medium.com/@BBerdah/growing-beyond-the-advertising-model-to-achieve-democracys-true-potential-5990de48a86f)
 
@@ -58,7 +58,7 @@ The durable and unsolvable problems caused by advertising giants. The fault do n
 ## Market Overview
 
 <p align="center"><a href="https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f" target="_blank">
-<img border="0" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
+<img height="200" alt="CryptoCash" src="https://github.com/Ahirice/BCC/blob/master/assets/5-cryptocash.jpg?raw=true"></p>
 
 [Why are cryptocurrencies better than cash? | May 2018](https://medium.com/@BBerdah/why-are-cryptocurrencies-better-than-cash-895ad8887b6f)
 
@@ -71,21 +71,21 @@ _Note: All the articles in this section were written for a token-based compensat
 ### Content Distribution Platform
 
 <p align="center"><a href="https://medium.com/@BBerdah/hilo-the-place-where-the-crypto-community-can-learn-share-and-grow-7074401e9d3a3" target="_blank">
-<img border="0" alt="Injii" src="https://cdn-images-1.medium.com/max/1100/1*jV070inm3_8xcWoQVMBccQ.png"></p>
+<img height="200" alt="Injii" src="https://cdn-images-1.medium.com/max/1100/1*jV070inm3_8xcWoQVMBccQ.png"></p>
 
 [Hilo, the place where the crypto community can learn, share and grow? | June 2018](https://medium.com/@BBerdah/hilo-the-place-where-the-crypto-community-can-learn-share-and-grow-7074401e9d3a)
 
 The cryptocurrency community is in need of reliable services to grow and exchange; its own, made with its tech. Will Hilo be that place?
 
 <p align="center"><a href="https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3" target="_blank">
-<img border="0" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true"></p>
+<img height="200" alt="Injii" src="https://github.com/Ahirice/BCC/blob/master/assets/6-injii.jpg?raw=true"></p>
 
 [Fixing online streaming: from a mafia to an ecosystem with Injii | May 2018](https://medium.com/datadriveninvestor/fixing-online-streaming-from-a-mafia-to-an-ecosystem-with-injii-d8f6860b39a3)
 
 Online streaming services are facing more and more criticisms: excessive commission on the videos publisher ads (~50% of the total advertising revenues), unfair and unclear moderation policy, copyright enforcement... An overview of how Injii's intend to turn the mafia into a neatly organized and structured ecosystem.
 
 <p align="center"><a href="https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c" target="_blank">
-<img border="0" alt="HowDoo" src="https://github.com/Ahirice/BCC/blob/master/assets/7-howdoo.jpg?raw=true"></p>
+<img height="200" alt="HowDoo" src="https://github.com/Ahirice/BCC/blob/master/assets/7-howdoo.jpg?raw=true"></p>
 
 [Howdoo we make social great again? We decentralize it! | May 2018](https://medium.com/@BBerdah/howdoo-we-make-social-great-again-we-decentralize-it-be005016893c)
 
@@ -101,14 +101,14 @@ The music industry is ripe with fraud, abuses and simply archaic though processe
 ### Crypto Exchanges and Ecosystem
 
 <p align="center"><a href="https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb" target="_blank">
-<img border="0" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true"></p>
+<img height="200" alt="CoinJanitor" src="https://github.com/Ahirice/BCC/blob/master/assets/9-coinjanitor.jpg?raw=true"></p>
 
 [CoinJanitor: the circle of life and death continues, decentralized | May 2018](https://medium.com/@BBerdah/coinjanitor-the-circle-of-life-and-death-continues-decentralized-f3e1977a6dcb)
 
 What happens when crypto projects fail and are no longer maintained? Currently: a slow disappearance. With CoiJanitor? A structured farewell organized by the community: the is coin bought-out, the underlying blockchain decommissioned and the code of the project is made accessible in an open-source blockchain library.
 
 <p align="center"><a href="https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b" target="_blank">
-<img border="0" alt="Epiphany" src="https://github.com/Ahirice/BCC/blob/master/assets/10-epiphany.jpg?raw=true"></p>
+<img height="200" alt="Epiphany" src="https://github.com/Ahirice/BCC/blob/master/assets/10-epiphany.jpg?raw=true"></p>
 
 [Crypto exchanges are getting out of hand, do we need an epiphany? | May 2018](https://medium.com/datadriveninvestor/crypto-exchanges-are-getting-out-of-hands-do-we-need-an-epiphany-367092d44e3b)
 
@@ -117,21 +117,21 @@ An analysis of the centralizations issues posed by major crypto-exchanges and th
 ### Financial Services
 
 <p align="center"><a href="https://medium.com/@BBerdah/how-to-restore-public-trust-in-charities-509cb751b1d6" target="_blank">
-<img border="0" alt="Vantage" src="https://github.com/Ahirice/BCC/blob/master/assets/12-vantage.png?raw=true"></p>
+<img height="200" alt="Vantage" src="https://github.com/Ahirice/BCC/blob/master/assets/12-vantage.png?raw=true"></p>
 
 [How to restore public trust in charities? Give them a hands-on framework to achieve transparency with Vantage | June 2018](https://medium.com/@BBerdah/how-to-restore-public-trust-in-charities-509cb751b1d6)
 
 Transparency for non-profits is a stimulating ideal, but it's hard to execute. Could a dedicated token help them update their internal software to match the expectations of a modern audience?
 
 <p align="center"><a href="https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e" target="_blank">
-<img border="0" alt="Pigzbe" src="https://github.com/Ahirice/BCC/blob/master/assets/11-pizgbe.jpg?raw=true"></p>
+<img height="200" alt="Pigzbe" src="https://github.com/Ahirice/BCC/blob/master/assets/11-pizgbe.jpg?raw=true"></p>
 
 [Keep your child’s hands out of the piggy bank with Pigzbe | May 2018](https://medium.com/@BBerdah/keep-your-child-hands-out-of-the-piggy-bank-with-pigzbe-ea16b7e87d7e)
 
 Presenting a creative and user-friendly cryptocurrency to help children's learn about money and investing while letting their parents in control: Pigzbe.
 
 <p align="center"><a href="https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde" target="_blank">
-<img border="0" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/1100/1*kyMhkHJzdLsKcRZzvff8QA.jpeg"></p>
+<img height="200" alt="Pigzbe" src="https://cdn-images-1.medium.com/max/1100/1*kyMhkHJzdLsKcRZzvff8QA.jpeg"></p>
 
 [Providing financial services and support to unbanked farmers who got let down by fiat currencies with EthicHub | June2018](https://medium.com/@BBerdah/providing-financial-services-and-support-to-unbanked-farmers-who-got-let-down-by-fiat-currencies-97658771ffde)
 
@@ -140,7 +140,7 @@ The price of cash varies around the world, and the most impoverished countries p
 ### Others
 
 <p align="center"><a href="https://medium.com/@BBerdah/before-robots-that-build-themselves-lets-start-by-building-robots-the-smart-way-e4ecc5d12014" target="_blank">
-<img border="0" alt="Kambria" src="https://cdn-images-1.medium.com/max/1250/1*GUzExY_rdzsppKwaA1wcnw.jpeg"></p>
+<img height="200" alt="Kambria" src="https://cdn-images-1.medium.com/max/1250/1*GUzExY_rdzsppKwaA1wcnw.jpeg"></p>
 
 [Before robots that build themselves, let’s start by building robots the smart way | July 2018](https://medium.com/@BBerdah/before-robots-that-build-themselves-lets-start-by-building-robots-the-smart-way-e4ecc5d12014)
 
@@ -150,7 +150,7 @@ Want better robots? Let's smarten up the process to design them: open-source and
 
 <p align="center">
 <a href="https://recast.ai/ahirice/sato-cryptobot/train/?utm_source=github&utm_medium=referral&utm_campaign=sato" target="_blank">
-<img border="0" alt="MessengerButton" src="https://github.com/Ahirice/BCC/blob/master/assets/sato-banner.png?raw=true">
+<img height="200" alt="Sato" src="https://github.com/Ahirice/BCC/blob/master/assets/sato-banner.png?raw=true">
 </p>
 
 [Sato](https://github.com/Ahirice/sato) is a cryptocurrency chatbot made with Python and [Recast.AI](https://recast.ai/?utm_source=brice&utm_medium=specialprincessjustine) The whole creation process of Sato has been documented, allowing you to easily reproduce him by forking the GitHub repo and Recast.AI bot or reconstructing it yourself.
