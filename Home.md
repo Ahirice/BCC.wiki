@@ -12,7 +12,7 @@ Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of
 Decentralize everything! But wait, what does it even mean? Essentially it's the dawn of a new world order. No biggie really, but enough to be worth 12 min of your time to get what is happening.
 
 <p align="center"><a href="https://medium.com/@BBerdah/money-101-discarding-the-myth-of-bartering-to-understand-bitcoin-better-3b8e66cd2e77" target="_blank">
-<img border="0" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/1250/1*OSst4eBGfG4XiHC7j31zZQ.jpeg"></p>
+<img border="400" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/1250/1*OSst4eBGfG4XiHC7j31zZQ.jpeg"></p>
 
 [Money 101 - Discarding the myth of bartering to understand Bitcoin better | July 2018](https://medium.com/@BBerdah/money-101-discarding-the-myth-of-bartering-to-understand-bitcoin-better-3b8e66cd2e77)
 
