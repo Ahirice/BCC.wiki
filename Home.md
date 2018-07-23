@@ -137,6 +137,15 @@ Presenting a creative and user-friendly cryptocurrency to help children's learn 
 
 The price of cash varies around the world, and the most impoverished countries pay the heaviest toll. How to even the odds with EthicHub?
 
+### Others
+
+<p align="center"><a href="https://medium.com/@BBerdah/before-robots-that-build-themselves-lets-start-by-building-robots-the-smart-way-e4ecc5d12014" target="_blank">
+<img border="0" alt="Kambria" src="https://cdn-images-1.medium.com/max/1250/1*GUzExY_rdzsppKwaA1wcnw.jpeg"></p>
+
+[Before robots that build themselves, let’s start by building robots the smart way | July 2018](https://medium.com/@BBerdah/before-robots-that-build-themselves-lets-start-by-building-robots-the-smart-way-e4ecc5d12014)
+
+Want better robots? Let's smarten up the process to design them: open-source and collaboration incentived through game-theory mechanisms from the design phase to consumer or business applications.
+
 ## Satofololio the cryptocurrency chatbot
 
 <p align="center">
