@@ -41,10 +41,18 @@ The rise of the Nation as a Service is an underlying trend forcing a paradigm sh
 ## Privacy and Online Advertising
 
 <p align="center">
+<a href="https://medium.com/@BBerdah/respecting-users-privacy-the-oddity-that-must-become-a-standard-1252fbf54189" target="_blank">
+<img height="200" alt="PrivacyOddityStandard" src="https://cdn-images-1.medium.com/max/2000/1*GeqrFgRdLo4O0ynzN2Nx9w.jpeg"></p>
+
+[Respecting Users’ Privacy: The oddity that must become a standard | July 2018](https://medium.com/@BBerdah/respecting-users-privacy-the-oddity-that-must-become-a-standard-1252fbf54189)
+
+Where did our online privacy go? It disappeared down the Google-Apple-Facebook flush. An overview of the digital tracking net and the presentation of the basic tools to escape it.
+
+<p align="center">
 <a href="https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf" target="_blank">
 <img height="200" alt="FacebookxCambridge" src="https://github.com/Ahirice/BCC/blob/master/assets/1-facebookxcambridge.jpg?raw=true"></p>
 
-[Facebook X Cambridge Analytica : the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
+[Facebook X Cambridge Analytica: the hidden cost of free services | April 2018](https://medium.com/@BBerdah/facebook-x-cambridge-analytica-the-hidden-cost-of-free-services-3f5724e80baf)
 
 An overview of the individual and societal consequences of the current free supported by ads business model adopted by most major free online services. Is the advertising model even sustainable?
 
