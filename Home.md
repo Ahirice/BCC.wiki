@@ -18,6 +18,13 @@ Decentralize everything! But wait, what does it even mean? Essentially it's the 
 
 How do we go from metal-backed currencies to Bitcoin? It's a journey starting with forgetting the fairy tales we've heard about bartering. Then, we can consider the upcoming monetary innovations.
 
+<p align="center"><a href="https://medium.com/@BBerdah/non-fungible-tokens-explained-with-blastoise-and-charizard-2ee391fb2991" target="_blank">
+<img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/1250/1*TpkRsB5YNVsQ1RfVjHiRcw.png"></p>
+
+[Non-fungible tokens explained with Blastoise and Charizard | August 2018](https://medium.com/@BBerdah/non-fungible-tokens-explained-with-blastoise-and-charizard-2ee391fb2991)
+
+Complex concepts made accessible thanks to Pokémon cards: the future of tokenization on the Ethereum network - from non-fungible tokens to ERCs (Ethereum Request for Comment).
+
 <p align="center"><a href="https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2" target="_blank">
 <img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*7JC8j0pujpl_4RMraCSS-A.jpeg"></p>
 
