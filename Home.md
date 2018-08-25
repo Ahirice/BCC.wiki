@@ -25,6 +25,13 @@ How do we go from metal-backed currencies to Bitcoin? It's a journey starting wi
 
 Complex concepts made accessible thanks to Pokémon cards: the future of tokenization on the Ethereum network - from non-fungible tokens to ERCs (Ethereum Request for Comment).
 
+<p align="center"><a href="https://hackernoon.com/is-stability-a-necessity-for-cryptocurrencies-mainstream-adoption-c2c083a97dc9" target="_blank">
+<img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/1600/1*H6FHf3sn2oLtcIZCnzBwyg.jpeg"></p>
+
+[Is stability a necessity for cryptocurrencies mainstream adoption? | August 2018](https://hackernoon.com/is-stability-a-necessity-for-cryptocurrencies-mainstream-adoption-c2c083a97dc9)
+
+Stablecoins provide an answer to one of the main concern of the general audience with cryptos: volatility. But it comes with a cost: centralization. Can future projects solve our present dilemma?
+
 <p align="center"><a href="https://medium.com/@BBerdah/the-hitchhikers-guide-to-crypto-bullshit-how-to-spot-a-shitcoin-4ab9191d73b2" target="_blank">
 <img height="200" alt="CryptoCash" src="https://cdn-images-1.medium.com/max/2000/1*7JC8j0pujpl_4RMraCSS-A.jpeg"></p>
 
