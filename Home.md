@@ -1,5 +1,7 @@
 Welcome to Brice's Crypto Compendium. Here, you'll find a structured overview of all my articles addressing cryptocurrency and decentralization. Happy reading!
 
+[Find all the crypto related articles on EcoCrypto](https://ecocrypto.fr/en/home/)
+
 [Tu parles Français ? On se retrouve ici cher compatriote](https://ecocrypto.fr)
 
 ## The Crypto Onboarding Kit
